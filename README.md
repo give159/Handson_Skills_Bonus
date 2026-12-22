@@ -55,7 +55,7 @@ ZIP でダウンロードしたあとは、メモ帳でも開ける `README.txt`
 
 ## 確かめた環境
 
-Linux、Python 3.13.18、Claude Code 2.1.346 です。Windows の Chrome では、できあがった HTML の画面を確かめました。macOS、Chrome 以外のブラウザーは、確かめていません。
+Linux、Python 3.13.18、Claude Code 2.1.346 です。Windows の Chrome では、できあがった HTML の画面を確かめました。macOSでの動作検証は、未完了です。
 
 すべてのファイルは、UTF-8（改行は LF）です。ファイル名は、化けないように、半角英数字だけにしてあります。エディターで文字が化けるときは、文字コードを UTF-8 にして開き直してください。
 
